@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">V&#237;ctor Gurbani Carballo's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 77, Total Commits  (last year) : 1419, Total PRs: 153, Total Issues: 25, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 77, Total Commits  (last year) : 1418, Total PRs: 153, Total Issues: 25, Contributed to (last year): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 69.68469760017393;
+        stroke-dashoffset: 69.68697233096006;
       }
     }
   
